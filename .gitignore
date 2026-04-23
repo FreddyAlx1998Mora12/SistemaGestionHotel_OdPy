@@ -1,0 +1,128 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+ENV/
+.venv/
+pyenv/
+pip-log.txt
+pip-delete-this-directory.txt
+htmlcov/
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*,cover
+.hypothesis/
+.pytest_cache/
+.pyre/
+cython_debug/
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+media/
+staticfiles/
+*.log
+.env
+.env.*
+
+# Django
+*.pot
+*.mo
+*.sqlite3
+*.sqlite3-journal
+celerybeat-schedule
+django-debug.log
+static/
+files/
+
+# Odoo
+addons/
+odoo-bin
+*.log
+*.sql
+*.dump
+*.zip
+*.egg-info/
+.migrate.log
+localrc
+server/tools/cache/
+filestore/
+
+# Java / Microservicios
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+*.zip
+*.tar.gz
+*.log
+*.iml
+*.ipr
+*.iws
+target/
+build/
+out/
+.gradle/
+.cache/
+
+# IDE / Editor
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+
+# Sistema
+.DS_Store
+Thumbs.db
+*~
+
+
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Entornos virtuales
+venv/
+env/
+ENV/
+.venv/
+
+# Variables de entorno
+.env
+.env.*
+
+# Django
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+
+# Archivos de media y estáticos
+/media/
+/staticfiles/
+
+# Migraciones (opcional, algunos prefieren versionarlas)
+**/migrations/*.py
+!**/migrations/__init__.py
+
+# Archivos de IDEs
+.vscode/
+.idea/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Archivos temporales
+*.swp
+*.tmp
